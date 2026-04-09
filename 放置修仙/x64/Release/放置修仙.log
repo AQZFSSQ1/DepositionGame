@@ -1,0 +1,27 @@
+﻿  view.cpp
+D:\code\vs\c++\放置修仙（最终定档）\view.cpp(1096,25): warning C4477: “sprintf_s”: 格式字符串“%d”需要类型“int”的参数，但可变参数 1 拥有了类型“__int64”
+      D:\code\vs\c++\放置修仙（最终定档）\view.cpp(1096,25):
+      请考虑在格式字符串中使用“%lld”
+      D:\code\vs\c++\放置修仙（最终定档）\view.cpp(1096,25):
+      请考虑在格式字符串中使用“%Id”
+      D:\code\vs\c++\放置修仙（最终定档）\view.cpp(1096,25):
+      请考虑在格式字符串中使用“%I64d”
+  
+D:\code\vs\c++\放置修仙（最终定档）\view.cpp(1098,25): warning C4477: “sprintf_s”: 格式字符串“%d”需要类型“int”的参数，但可变参数 1 拥有了类型“__int64”
+      D:\code\vs\c++\放置修仙（最终定档）\view.cpp(1098,25):
+      请考虑在格式字符串中使用“%lld”
+      D:\code\vs\c++\放置修仙（最终定档）\view.cpp(1098,25):
+      请考虑在格式字符串中使用“%Id”
+      D:\code\vs\c++\放置修仙（最终定档）\view.cpp(1098,25):
+      请考虑在格式字符串中使用“%I64d”
+  
+D:\code\vs\c++\放置修仙（最终定档）\view.cpp(1081,12): warning C4101: “y”: 未引用的局部变量
+D:\code\vs\c++\放置修仙（最终定档）\view.cpp(1081,9): warning C4101: “x”: 未引用的局部变量
+D:\code\vs\c++\放置修仙（最终定档）\view.cpp(1419,50): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+放置修仙\x64\Release\datastruct.obj : warning LNK4042: 对象被多次指定；已忽略多余的指定
+  正在生成代码
+  0 of 466 functions ( 0.0%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  已完成代码的生成
+  放置修仙.vcxproj -> D:\code\vs\c++\放置修仙（最终定档）\x64\Release\放置修仙.exe
